@@ -52,17 +52,31 @@ defaults:
       type: "posts" # previously `post` in Jekyll 2.2.
     values:
       layout: "post"
+  -
+    # Default image for link previews (a page can set its own `image:`)
+    scope:
+      path: ""
+    values:
+      image: /public/share-card.jpg
 
 # Fix date/time generation
 timezone: America/New_York
 
 # jekyll-seo-tag stuff
-logo: ""
-# site-wide description (for Google snippet?)
-description: ""
-# for including in shared tweets?
+logo: /public/favicon-320x320.png
+# Site-wide description: used by Google and in link previews
+description: "Ravi Udeshi is an election administrator who loves technology and building things."
+# Link previews on X/Twitter: show the big share image
 twitter:
   username: rkudeshi
+  card: summary_large_image
+# Tells Google these profiles belong to Ravi (keep in sync with _data/social.yml)
+social:
+  name: Ravi Udeshi
+  links:
+    - https://www.linkedin.com/in/rkudeshi
+    - https://x.com/rkudeshi
+    - https://www.threads.com/@rkudeshi
 
 # Fix foootnotes on iOS
 kramdown:
