@@ -2,6 +2,7 @@
 layout: default
 permalink: /projects
 title: Projects
+description: "Things Ravi Udeshi has built: an \"I Voted\" sticker database, an early voting turnout dashboard, a recount tracker, and an Oscars tracker."
 ---
 
 <article class="page projects-intro">
