@@ -1,0 +1,19 @@
+// CONTRAST (light mode): darken the light-gray text so it meets the
+// 4.5:1 minimum for readable text. Same layout and colors, just a bit darker.
+
+// Dates, labels and meta under titles: #9a9a9a (2.8:1) -> #6b6f78 (5.1:1)
+.post-meta, .archives-dates, .home-section-header h2, .project-jump-label,
+.social-links-label, .timeline-dates, .page-meta {
+    color: #6b6f78;
+}
+// "Read more" bar under homepage posts: #888 -> #626670
+a.read-more { color: #626670; }
+// Dot between "Visit - About" on project cards
+.project-card-actions { color: #8d929b; }
+
+// Header links: full-strength sky blue instead of half-faded (2.6:1 -> 5.9:1)
+.masthead-menu-item { opacity: 1; color: #9fd2f5; }
+.masthead-menu-item:hover { opacity: 1; }
+
+// Name tab: same sky-blue tab, dark navy name instead of white (1.8:1 -> 9.6:1)
+.masthead-menu-item:first-child { color: #1f2635; text-shadow: none; }
