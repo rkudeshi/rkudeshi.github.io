@@ -42,11 +42,14 @@ title: "Ravi Udeshi"
   {% endif %}
 </div>
 
+{% comment %} "More posts" lists the 10 posts after the ones shown on this page {% endcomment %}
+{% assign more_offset = paginator.page | times: paginator.per_page %}
+{% if site.posts.size > more_offset %}
 <div class="more-posts">
   <aside class="related">
     <h3>More posts</h3>
     <ul class="related-posts">
-      {% for post in paginator.posts limit:20 %}
+      {% for post in site.posts offset: more_offset limit: 10 %}
       <li>
         <span class="archives-dates"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time></span>
         <span class="archives-titles"><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></span>
@@ -55,3 +58,4 @@ title: "Ravi Udeshi"
     </ul>
   </aside>
 </div>
+{% endif %}
