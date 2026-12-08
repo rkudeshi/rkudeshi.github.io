@@ -28,3 +28,10 @@
   logo: /public/projects/oscars-logo.svg
   screenshot: /public/projects/oscars-screenshot.jpg
   blurb: Every film with a real shot at an Oscar nomination, and where to watch it.
+
+- id: movies
+  name: Watch Good Movies
+  url: https://movies.raviudeshi.com
+  logo: /public/projects/movies-logo.svg
+  screenshot: /public/projects/movies-screenshot.jpg
+  blurb: A TV‑optimized interface for finding good movies on your streaming services.

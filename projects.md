@@ -2,7 +2,7 @@
 layout: default
 permalink: /projects
 title: Projects
-description: "Things Ravi Udeshi has built: an \"I Voted\" sticker database, an early voting turnout dashboard, a recount tracker, and an Oscars tracker."
+description: "Things Ravi Udeshi has built: an \"I Voted\" sticker database, an early voting turnout dashboard, a recount tracker, an Oscars tracker, and a guide to good movies on streaming."
 ---
 
 <article class="page projects-intro">
@@ -43,6 +43,9 @@ description: "Things Ravi Udeshi has built: an \"I Voted\" sticker database, an 
   {% when 'oscars' %}
   <p>Every year I try to watch every movie nominated in every category at the Oscars, a challenge known as the Oscars Death Race. For years I tracked it here with my <a href="{{ site.baseurl }}/blog">Oscars checklists</a>. Oscars Watch turns those checklists into a live site.</p>
   <p>It lists every film with a real shot at a nomination, using Gold Derby's combined odds, and shows where to watch each one in the US, whether in theaters or streaming. You can mark the films you've seen to track your own progress, and follow the odds as they move toward nominations in January.</p>
+  {% when 'movies' %}
+  <p>Watch Good Movies started as a TV-friendly way to browse Oscars Watch from the couch. It has since grown into its own site with one goal: helping people find good movies to watch. Every film on it is either rated 80% or higher on Rotten Tomatoes or up for an Oscar.</p>
+  <p>Pick the streaming services you have, and it shows what's new, what's popular, and what's leaving soon, along with this year's Oscar race, past Oscar films, collections, directors, and my own picks. You can also quickly rate the ones you've already seen.</p>
   {% endcase %}
 
   {% unless p.coming_soon %}<p><a class="project-entry-visit" href="{{ p.url }}">Visit {{ p.name }}&nbsp;&rarr;</a></p>{% endunless %}
